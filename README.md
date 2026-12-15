@@ -15,7 +15,9 @@ https://youtu.be/Z-sXNXA7LJI?si=3wT3UTy88ALPSuk_
 
 https://chromewebstore.google.com/detail/youtube-subtitle-loader/lkffaclmmddbdaoccdndflefbjhpollp?hl=en
 
+#### Серия 658
 
+В этом репозитории есть субтитры для серии 658. На Youtube лежат две серии с этим номером — от 1 апреля 2020 года и от 20 июля 2020 года. Субтитры предназначены для серии от 1 апреля.
 
 
 
